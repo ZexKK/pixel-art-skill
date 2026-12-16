@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pixel Art"
+  short_description: "创作与转绘像素画、提取网格、精确编辑并验证 Godot 资产"
+  default_prompt: "用 $pixel-art 根据参考图和项目色板绘制原生像素精灵，检查两种尺寸后交付源码和验证报告。"

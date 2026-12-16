@@ -1,0 +1,46 @@
+{
+  "hframes": 4,
+  "vframes": 1,
+  "frames": [
+    {
+      "file": "sentinel_00.png",
+      "duration_ms": 1350,
+      "region": [
+        0,
+        0,
+        24,
+        24
+      ]
+    },
+    {
+      "file": "sentinel_01.png",
+      "duration_ms": 70,
+      "region": [
+        24,
+        0,
+        24,
+        24
+      ]
+    },
+    {
+      "file": "sentinel_02.png",
+      "duration_ms": 90,
+      "region": [
+        48,
+        0,
+        24,
+        24
+      ]
+    },
+    {
+      "file": "sentinel_03.png",
+      "duration_ms": 70,
+      "region": [
+        72,
+        0,
+        24,
+        24
+      ]
+    }
+  ]
+}

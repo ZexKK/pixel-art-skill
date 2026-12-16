@@ -1,0 +1,21 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local credentials and editor settings
+.env
+.env.*
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Local validation output and experiments; not part of the release
+/.validation/
+/mario/
+/reference-demo/
+/demo/draft/
+/demo/review/*_validation.json
