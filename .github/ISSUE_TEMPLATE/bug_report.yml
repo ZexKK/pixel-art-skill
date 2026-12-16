@@ -1,0 +1,24 @@
+name: Bug report / 问题报告
+description: Report a reproducible failure or incorrect pixel output / 报告可复现的问题
+body:
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment / 环境
+      description: OS, Python and Pillow versions; Codex or direct Python use; Create/Redraw/Extract/Edit mode.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Minimal reproduction / 最小复现
+      description: Include commands or a small script. Attach references only if you may share them; state their source and license. Remove private data.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual result / 预期与实际结果
+      description: Include the full error, or native PNGs and enlarged previews for visual problems.
+    validations:
+      required: true

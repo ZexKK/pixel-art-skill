@@ -1,0 +1,17 @@
+name: Feature request / 功能建议
+description: Describe a concrete workflow need / 说明实际使用需求
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Use case / 使用场景
+      description: What are you trying to do, and what prevents it today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested behavior / 建议行为
+      description: Describe expected inputs and outputs, and any workaround you have tried.
+    validations:
+      required: true
